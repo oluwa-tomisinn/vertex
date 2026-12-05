@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 112" role="img" aria-label="Vertex Engineering &amp; Design logo">
+<defs><linearGradient id="mblade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3D8BFF"/><stop offset="1" stop-color="#1E56C8"/></linearGradient></defs>
+<g>
+<path d="M8 6 H30 Q52 6 52 28 V104 H32 Q8 104 8 80 Z" fill="#16212F"/>
+<path d="M58 12 L84 38 C92 46 96 52 96 64 V104 H82 L58 76 C56 60 56 28 58 12 Z" fill="url(#mblade)"/>
+<path d="M102 104 V70 Q102 48 124 48 V104 Z" fill="#16212F"/>
+</g>
+<g font-family="Inter,'Segoe UI',Arial,sans-serif" fill="#16212F">
+<text x="136" y="62" font-size="34" font-weight="800" letter-spacing=".5">M</text>
+<rect x="160" y="36" width="24" height="7"/>
+<rect x="160" y="47" width="24" height="7" fill="#2F7DE1"/>
+<rect x="160" y="58" width="24" height="7"/>
+<text x="188" y="62" font-size="34" font-weight="800" letter-spacing=".5">ETRICLY</text>
+<text x="137" y="88" font-size="13" font-weight="500" letter-spacing="5.5">SOLUTIONS</text>
+</g>
+</svg>
+

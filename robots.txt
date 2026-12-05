@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vertexengineeringanddesign.com/sitemap.xml
